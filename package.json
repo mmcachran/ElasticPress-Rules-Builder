@@ -34,7 +34,7 @@
     "caniuse-db": "^1.0.30000798",
     "css-mqpacker": "latest",
     "del": "^3.0.0",
-    "eslint": "^4.16.0",
+    "eslint": "^10.17.0",
     "eslint-loader": "^1.9.0",
     "gulp": "^3.9.1",
     "gulp-cssnano": "^2.1.2",
@@ -48,7 +48,7 @@
     "pump": "^1.0.3",
     "require-dir": "^0.3.2",
     "run-sequence": "^1.2.2",
-    "webpack": "^3.10.0",
+    "webpack": "^5.114.5",
     "webpack-stream": "^3.2.0",
     "husky": "^1.1.4"
   },
